@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#101210" />
+  <title>THE VEIL: UNKNOWN</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="game" class="game-shell">
+    <canvas id="scene" aria-label="First-person view of the haunted villa"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="topbar">
+      <button class="brand" id="brandHome" aria-label="Open main menu"><span class="brand-mark">V</span><span>THE VEIL <i> / UNKNOWN</i></span></button>
+      <div class="chapter"><span class="eyebrow" id="chapterDay">DAY 01 · ARRIVAL</span><span id="clock">18:42</span></div>
+      <button class="icon-button" id="pauseButton" aria-label="Pause game">Ⅱ</button>
+    </header>
+    <section class="mission-card" id="missionCard">
+      <span class="eyebrow">CURRENT OBJECTIVE</span><p id="objectiveText">Find a way inside the villa.</p>
+      <div class="objective-progress"><span id="objectiveProgress"></span></div>
+      <button class="text-button" id="journalButton">FIELD NOTES <span>↗</span></button>
+    </section>
+    <div class="location-label"><span class="location-line"></span><div><span class="eyebrow" id="zoneTag">EXTERIOR · 01</span><h1 id="locationName">Jungle Road</h1></div></div>
+    <div class="scene-caption" id="caption" aria-live="polite"></div>
+    <div class="threat-wrap"><span class="eyebrow">PRESENCE</span><div class="threat-meter"><span id="threatFill"></span></div><span class="threat-state" id="threatState">DORMANT</span></div>
+    <button class="map-toggle" id="mapButton"><span>▦</span> MAP <kbd>M</kbd></button>
+    <div class="scene-controls" id="moveControls" aria-label="Movement controls"></div>
+    <div class="bottom-hud">
+      <div class="inventory-block"><div class="hud-label">CARRYING <span id="itemCount">0 / 6</span></div><div class="inventory-slots" id="inventory"></div></div>
+      <div class="action-block"><div class="target-line" id="targetLine"><span class="target-dot"></span><span id="targetText">Nothing within reach</span></div><button class="interact-button" id="interactButton"><span class="interact-key">E</span><span id="interactText">LOOK AROUND</span><span class="interact-arrow">↗</span></button></div>
+      <div class="tool-block"><button id="flashlightButton" class="tool-button" aria-label="Toggle flashlight"><span>◉</span><small>LIGHT</small><kbd>F</kbd></button><button id="crouchButton" class="tool-button" aria-label="Toggle crouch"><span>⌄</span><small id="crouchLabel">MOVE QUIET</small><kbd>C</kbd></button></div>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <div class="modal-layer" id="modalLayer" aria-hidden="true"></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
